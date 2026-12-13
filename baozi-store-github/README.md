@@ -43,7 +43,7 @@ Cadastre primeiro o cliente em `POST http://localhost:8080/clientes`:
 
 ```json
 {
-  "nome": "Antonio Eris Kwiatkowski Junior - RU 5249414",
+  "nome": "Antonio Eris Kwiatkowski Junior - RU 1234567",
   "clienteDesde": "2026-11-30"
 }
 ```
